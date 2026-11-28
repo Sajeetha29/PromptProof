@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+<defs><marker id="arrow-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arrow-ink-start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><marker id="arrow-indigo" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker><marker id="arrow-indigo-start" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#4F46E5"/></marker><marker id="arrow-sky" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#0284C7"/></marker></defs>
+<rect y="0" width="1600" height="1000" fill="#FFFFFF"/>
+<text x="60" y="58" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="30" font-weight="800" fill="#0F172A" text-anchor="start">PromptProof · System Architecture</text>
+<text x="60" y="86" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#64748B" text-anchor="start">AI-assisted coding assessment platform: single Node.js service, real-time over Socket.IO, Groq for AI, Resend + Twilio for comms</text>
+<rect x="40" y="112" width="1520" height="168" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="60" y="142" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="2">CLIENTS · BROWSER SPA</text>
+<text x="1540" y="142" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#64748B" text-anchor="end">React 19 · Vite · Tailwind · Monaco editor · Zustand · Recharts</text>
+<rect x="60" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="76" y="176" width="30" height="30" rx="8" fill="#FEF2F2" stroke="#FEF2F2" stroke-width="1.5"/>
+<circle cx="91" cy="191" r="6" fill="#DC2626"/>
+<text x="116" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Candidate Workspace</text>
+<text x="76" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">3-pane IDE + AI chat</text>
+<text x="76" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Token Grand Prix HUD</text>
+<rect x="305" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="321" y="176" width="30" height="30" rx="8" fill="#EEF2FF" stroke="#EEF2FF" stroke-width="1.5"/>
+<circle cx="336" cy="191" r="6" fill="#4F46E5"/>
+<text x="361" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Evaluator Dashboard</text>
+<text x="321" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Cohort · scorecards</text>
+<text x="321" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Race Replay (live)</text>
+<rect x="550" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="566" y="176" width="30" height="30" rx="8" fill="#F0F9FF" stroke="#F0F9FF" stroke-width="1.5"/>
+<circle cx="581" cy="191" r="6" fill="#0284C7"/>
+<text x="606" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Placement Drives</text>
+<text x="566" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Roster upload · QR codes</text>
+<text x="566" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Live delivery status</text>
+<rect x="795" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="811" y="176" width="30" height="30" rx="8" fill="#F5F3FF" stroke="#F5F3FF" stroke-width="1.5"/>
+<circle cx="826" cy="191" r="6" fill="#7C3AED"/>
+<text x="851" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Admin Console</text>
+<text x="811" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Challenge bank</text>
+<text x="811" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">AI-Assist drafting</text>
+<rect x="1040" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1056" y="176" width="30" height="30" rx="8" fill="#ECFDF5" stroke="#ECFDF5" stroke-width="1.5"/>
+<circle cx="1071" cy="191" r="6" fill="#059669"/>
+<text x="1096" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Calibration Lab</text>
+<text x="1056" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Gold prompts vs judge</text>
+<text x="1056" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">MAE · Pearson r</text>
+<rect x="1285" y="160" width="229" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1301" y="176" width="30" height="30" rx="8" fill="#FFFBEB" stroke="#FFFBEB" stroke-width="1.5"/>
+<circle cx="1316" cy="191" r="6" fill="#D97706"/>
+<text x="1341" y="197" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#0F172A" text-anchor="start">Public Home</text>
+<text x="1301" y="230" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Live anonymised stats</text>
+<text x="1301" y="250" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Sign-in · access code</text>
+<path d="M 470 280 L 470 332" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink-start)"/>
+<text x="484" y="312" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="start">HTTPS · REST + JWT</text>
+<path d="M 1010 280 L 1010 332" fill="none" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrow-indigo)" marker-start="url(#arrow-indigo-start)"/>
+<text x="1024" y="312" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="start">WSS · Socket.IO (JWT handshake)</text>
+<rect x="40" y="332" width="1520" height="214" rx="16" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<text x="60" y="364" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#A5B4FC" text-anchor="start" letter-spacing="2">NODE.JS 22 · EXPRESS 4 · SOCKET.IO</text>
+<text x="1540" y="364" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="end">one process · dist-server/server.js · /api/health · graceful shutdown</text>
+<text x="60" y="388" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="start">Request pipeline</text>
+<rect x="60" y="400" width="300" height="28" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="72" y="419" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#E2E8F0" text-anchor="start">Security headers · CSP · HSTS</text>
+<rect x="60" y="434" width="300" height="28" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="72" y="453" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#E2E8F0" text-anchor="start">Rate limiting (auth · codes · AI)</text>
+<rect x="60" y="468" width="300" height="28" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="72" y="487" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#E2E8F0" text-anchor="start">JWT auth · org-scoped RBAC</text>
+<rect x="60" y="502" width="300" height="28" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="72" y="521" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#E2E8F0" text-anchor="start">Async error wrapper → JSON</text>
+<rect x="390" y="372" width="420" height="166" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="408" y="398" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">REST API</text>
+<text x="408" y="424" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">/api/auth · /api/access</text>
+<text x="792" y="424" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="end">sign-in · redeem</text>
+<text x="408" y="446" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">/api/sessions/:id/*</text>
+<text x="792" y="446" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="end">chat · run · submit</text>
+<text x="408" y="468" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">/api/drives · /api/evaluator</text>
+<text x="792" y="468" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="end">drives · race</text>
+<text x="408" y="490" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">/api/admin · /api/public</text>
+<text x="792" y="490" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="end">admin · stats</text>
+<text x="408" y="512" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">/api/webhooks/*</text>
+<text x="792" y="512" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="end">Resend · Twilio</text>
+<rect x="840" y="372" width="360" height="166" rx="12" fill="#1E293B" stroke="#4F46E5" stroke-width="1.5"/>
+<text x="858" y="398" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Socket.IO realtime rooms</text>
+<text x="858" y="426" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">org:&lt;id&gt;</text>
+<text x="970" y="426" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start">drive:event · cohort:changed</text>
+<text x="858" y="452" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">platform</text>
+<text x="970" y="452" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start">everything, all orgs</text>
+<text x="858" y="478" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">session:&lt;id&gt;</text>
+<text x="970" y="478" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start">timer · tokens · executions</text>
+<text x="858" y="504" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="12.5" font-weight="400" fill="#A5B4FC" text-anchor="start">public</text>
+<text x="970" y="504" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#94A3B8" text-anchor="start">platform:stats-changed</text>
+<rect x="1230" y="372" width="310" height="166" rx="12" fill="#1E293B" stroke="#334155" stroke-width="1.5"/>
+<text x="1248" y="398" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">Static SPA hosting</text>
+<text x="1248" y="426" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="start">dist/ assets · immutable cache</text>
+<text x="1248" y="452" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="start">index.html · no-cache</text>
+<text x="1248" y="478" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="start">Vite middleware in dev</text>
+<text x="1248" y="504" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#94A3B8" text-anchor="start">Unknown /api → JSON 404</text>
+<path d="M 560 546 L 560 594" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow-ink)"/>
+<text x="574" y="576" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="start">in-process calls</text>
+<rect x="40" y="600" width="1160" height="196" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="60" y="630" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="2">CORE SERVICES</text>
+<rect x="60" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="76" y="662" width="30" height="30" rx="8" fill="#ECFDF5" stroke="#ECFDF5" stroke-width="1.5"/>
+<circle cx="91" cy="677" r="6" fill="#059669"/>
+<text x="116" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Scoring Engine</text>
+<text x="76" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Rubric v1.2.0 (100 pts)</text>
+<text x="76" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">3× median LLM judge</text>
+<text x="76" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Efficiency index</text>
+<rect x="251" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="267" y="662" width="30" height="30" rx="8" fill="#ECFDF5" stroke="#ECFDF5" stroke-width="1.5"/>
+<circle cx="282" cy="677" r="6" fill="#059669"/>
+<text x="307" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Sandbox Runner</text>
+<text x="267" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Node vm · python3 -I</text>
+<text x="267" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Hidden-test redaction</text>
+<text x="267" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">2.8 s hard kill</text>
+<rect x="442" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="458" y="662" width="30" height="30" rx="8" fill="#FFFBEB" stroke="#FFFBEB" stroke-width="1.5"/>
+<circle cx="473" cy="677" r="6" fill="#D97706"/>
+<text x="498" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Bug Injector</text>
+<text x="458" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Seeded bugs in own code</text>
+<text x="458" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Verified to fail tests</text>
+<text x="458" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Root-cause gate</text>
+<rect x="633" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="649" y="662" width="30" height="30" rx="8" fill="#FEF2F2" stroke="#FEF2F2" stroke-width="1.5"/>
+<circle cx="664" cy="677" r="6" fill="#DC2626"/>
+<text x="689" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Race Engine</text>
+<text x="649" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Race Replay lanes</text>
+<text x="649" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Token Grand Prix</text>
+<text x="649" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Trophies · par pace</text>
+<rect x="824" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="840" y="662" width="30" height="30" rx="8" fill="#EEF2FF" stroke="#EEF2FF" stroke-width="1.5"/>
+<circle cx="855" cy="677" r="6" fill="#4F46E5"/>
+<text x="880" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">AI Gateway</text>
+<text x="840" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Guardrails in / out</text>
+<text x="840" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">L1–L5 token optimizer</text>
+<text x="840" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Groq client + retry</text>
+<rect x="1015" y="646" width="178" height="132" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1031" y="662" width="30" height="30" rx="8" fill="#F0F9FF" stroke="#F0F9FF" stroke-width="1.5"/>
+<circle cx="1046" cy="677" r="6" fill="#0284C7"/>
+<text x="1071" y="683" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A" text-anchor="start">Comms</text>
+<text x="1031" y="716" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Throttled send queue</text>
+<text x="1031" y="735" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Outbox + status model</text>
+<text x="1031" y="754" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Excel import / export</text>
+<rect x="1240" y="600" width="320" height="362" rx="16" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1.5"/>
+<text x="1260" y="630" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12" font-weight="700" fill="#64748B" text-anchor="start" letter-spacing="2">EXTERNAL SERVICES</text>
+<rect x="1260" y="644" width="280" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1276" y="660" width="30" height="30" rx="8" fill="#EEF2FF" stroke="#EEF2FF" stroke-width="1.5"/>
+<circle cx="1291" cy="675" r="6" fill="#4F46E5"/>
+<text x="1316" y="681" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Groq API</text>
+<text x="1276" y="714" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">gpt-oss-120b · gpt-oss-20b</text>
+<text x="1276" y="732" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">JSON mode · low reasoning</text>
+<rect x="1260" y="748" width="280" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1276" y="764" width="30" height="30" rx="8" fill="#F0F9FF" stroke="#F0F9FF" stroke-width="1.5"/>
+<circle cx="1291" cy="779" r="6" fill="#0284C7"/>
+<text x="1316" y="785" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Resend</text>
+<text x="1276" y="818" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Email + inline QR invites</text>
+<text x="1276" y="836" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Svix-signed delivery webhooks</text>
+<rect x="1260" y="852" width="280" height="96" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+<rect x="1276" y="868" width="30" height="30" rx="8" fill="#F0F9FF" stroke="#F0F9FF" stroke-width="1.5"/>
+<circle cx="1291" cy="883" r="6" fill="#0284C7"/>
+<text x="1316" y="889" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">Twilio</text>
+<text x="1276" y="922" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">SMS invites</text>
+<text x="1276" y="940" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#334155" text-anchor="start">Signed status callbacks</text>
+<path d="M 913 646 L 913 582 L 1215 582 L 1215 692 L 1254 692" fill="none" stroke="#4F46E5" stroke-width="2" marker-end="url(#arrow-indigo)"/>
+<text x="925" y="574" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#4F46E5" text-anchor="start">HTTPS chat completions</text>
+<path d="M 1193 712 L 1222 712 L 1222 796 L 1254 796" fill="none" stroke="#0284C7" stroke-width="2" marker-end="url(#arrow-sky)"/>
+<path d="M 1222 796 L 1222 900 L 1254 900" fill="none" stroke="#0284C7" stroke-width="2" marker-end="url(#arrow-sky)"/>
+<path d="M 1550 796 L 1578 796 L 1578 502 L 1560 502" fill="none" stroke="#0284C7" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow-sky)"/>
+<text x="1566" y="576" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#0284C7" text-anchor="end">signed webhooks</text>
+<path d="M 560 796 L 560 846" fill="none" stroke="#334155" stroke-width="2" marker-end="url(#arrow-ink)" marker-start="url(#arrow-ink-start)"/>
+<text x="574" y="826" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#334155" text-anchor="start">better-sqlite3 · synchronous · transactions</text>
+<rect x="40" y="852" width="1160" height="100" rx="16" fill="#FFFFFF" stroke="#334155" stroke-width="1.5"/>
+<rect x="60" y="874" width="56" height="56" rx="12" fill="#0F172A" stroke="#0F172A" stroke-width="1.5"/>
+<text x="88" y="909" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">DB</text>
+<text x="134" y="896" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A" text-anchor="start">SQLite · WAL mode · persistent volume (/data)</text>
+<text x="134" y="922" font-family="'Cascadia Mono', Consolas, 'JetBrains Mono', monospace" font-size="13" font-weight="400" fill="#334155" text-anchor="start">users · organizations · challenges · sessions · turns · executions · scores · drives · invites · outbox · audit_log · webhook_events</text>
+<circle cx="1256" cy="46" r="6" fill="#4F46E5"/>
+<text x="1268" y="50" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">AI</text>
+<circle cx="1316" cy="46" r="6" fill="#059669"/>
+<text x="1328" y="50" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Execution &amp; scoring</text>
+<circle cx="1476" cy="46" r="6" fill="#D97706"/>
+<text x="1488" y="50" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Debugging</text>
+<circle cx="1256" cy="74" r="6" fill="#DC2626"/>
+<text x="1268" y="78" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Racing</text>
+<circle cx="1346" cy="74" r="6" fill="#0284C7"/>
+<text x="1358" y="78" font-family="'Segoe UI', 'DM Sans', Arial, sans-serif" font-size="13" font-weight="400" fill="#334155" text-anchor="start">Comms</text>
+</svg>
